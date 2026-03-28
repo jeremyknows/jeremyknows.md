@@ -25,13 +25,13 @@ This is a **voice training tool** — it shapes content when intent is already c
 ### Claude Code / OpenClaw
 
 ```bash
-git clone https://github.com/jeremyknows/jeremyknows ~/.openclaw/skills/jeremyknows
+git clone https://github.com/jeremyknows/jeremyknows.md ~/.openclaw/skills/jeremyknows
 ```
 
 ### Cursor / Claude Desktop (custom skills folder)
 
 ```bash
-git clone https://github.com/jeremyknows/jeremyknows ~/path/to/your/skills/jeremyknows
+git clone https://github.com/jeremyknows/jeremyknows.md ~/path/to/your/skills/jeremyknows
 ```
 
 Then reference `jeremyknows/SKILL.md` in your agent config.

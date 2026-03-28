@@ -1,5 +1,5 @@
 ---
-name: jeremyknows
+name: jeremyknows.md
 description: Use when writing in Jeremy's voice based on his public X archive, especially for builder updates, community operator responses, launch posts, personal sincerity, and thread openings. Choose the right mode first, then follow the voice profile and exemplars.
 license: MIT
 model: sonnet
