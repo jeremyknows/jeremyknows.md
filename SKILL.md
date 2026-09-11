@@ -1,6 +1,6 @@
 ---
 name: jeremyknows.md
-description: Use when writing in Jeremy's voice based on his public X archive, especially for builder updates, community operator responses, launch posts, personal sincerity, and thread openings. Choose the right mode first, then follow the voice profile and exemplars.
+description: "Write in Jeremy's voice from his public X archive. Use for builder updates, community operator responses, launch posts, personal sincerity, and thread openings. Pick the mode first, then follow the voice profile and exemplars."
 license: MIT
 model: sonnet
 metadata:
